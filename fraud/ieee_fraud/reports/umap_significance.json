@@ -1,0 +1,47 @@
+{
+  "exploratory_training_sample": {
+    "n_transactions": 34538,
+    "n_fraud": 14538,
+    "n_legitimate": 20000,
+    "k_neighbors": 15,
+    "n_permutations": 10000,
+    "observed_fraud_purity": 0.6497271518319806,
+    "expected_fraud_purity_under_H0": 0.42091090714306395,
+    "null_fraud_purity_mean": 0.42089728986105385,
+    "null_fraud_purity_sd": 0.0014063712500544119,
+    "null_fraud_purity_max": 0.42709221809510706,
+    "p_value_fraud": 9.999000099990002e-05,
+    "observed_legit_purity": 0.73458,
+    "expected_legit_purity_under_H0": 0.5790601384022932,
+    "p_value_legit": 9.999000099990002e-05,
+    "effect_size_fraud_pp": 22.881624468891665,
+    "z_score_fraud": 162.709428226774,
+    "alpha": 0.05,
+    "reject_null": true
+  },
+  "confirmatory_heldout_test_period": {
+    "n_transactions": 7324,
+    "n_fraud": 3083,
+    "n_legitimate": 4241,
+    "k_neighbors": 15,
+    "n_permutations": 10000,
+    "observed_fraud_purity": 0.637214834036112,
+    "expected_fraud_purity_under_H0": 0.42086576539669535,
+    "null_fraud_purity_mean": 0.42088620175154073,
+    "null_fraud_purity_sd": 0.003096393203012899,
+    "null_fraud_purity_max": 0.43217645150827116,
+    "p_value_fraud": 9.999000099990002e-05,
+    "observed_legit_purity": 0.7105556865519138,
+    "expected_legit_purity_under_H0": 0.5789976785470435,
+    "p_value_legit": 9.999000099990002e-05,
+    "effect_size_fraud_pp": 21.634906863941666,
+    "z_score_fraud": 69.86471617173036,
+    "alpha": 0.05,
+    "reject_null": true
+  },
+  "notes": [
+    "one-sided Monte Carlo permutation test, p = (1 + #null >= observed) / (N + 1)",
+    "training-sample test is exploratory: features were selected with labels",
+    "held-out test uses frozen whitelist, preprocessing and UMAP fitted before seeing these rows"
+  ]
+}
